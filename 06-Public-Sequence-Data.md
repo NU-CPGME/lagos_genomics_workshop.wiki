@@ -63,7 +63,7 @@ fasterq-dump SRR11192680
 
 Get read sequences from a list of run IDs downloaded from SRA: 
 ```
-prefetch --option-file /projects/e32825/data/SRR_Acc_List.txt
+prefetch --option-file SRR_Acc_List.txt
 fasterq-dump SRR111*
 ```
 
