@@ -2,8 +2,8 @@
 
 *Egon A. Ozer, MD PhD (<e-ozer@northwestern.edu>)*  
 *Ramon Lorenzo Redondo, PhD (<ramon.lorenzo@northwestern.edu>)*  
-*Judd F. Hulquist, PhD (<judd.hultquist@northwestern.edu>)*
-*Lacy M. Simons, MPH (<lacy.simons@northwestern.edu>)*
+*Judd F. Hulquist, PhD (<judd.hultquist@northwestern.edu>)*  
+*Lacy M. Simons, MPH (<lacy.simons@northwestern.edu>)*  
 
 ---
 

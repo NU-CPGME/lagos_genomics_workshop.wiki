@@ -2,8 +2,8 @@
 
 *Egon A. Ozer, MD PhD (<e-ozer@northwestern.edu>)*  
 *Ramon Lorenzo Redondo, PhD (<ramon.lorenzo@northwestern.edu>)*  
-*Judd F. Hulquist, PhD (<judd.hultquist@northwestern.edu>)*
-*Lacy M. Simons, MPH (<lacy.simons@northwestern.edu>)*
+*Judd F. Hulquist, PhD (<judd.hultquist@northwestern.edu>)*  
+*Lacy M. Simons, MPH (<lacy.simons@northwestern.edu>)*  
 
 ---
 
@@ -321,7 +321,7 @@ Now, we will visualize our temporal tree.
 Read the tree
 
 ``` r
-time_tree <- read.nexus("timetree.nexus")
+time_tree <- read.nexus("timetree_out/timetree.nexus")
 TreeData<-as.data.frame(as_tibble(time_tree))
 names(TreeData)[4]<-"strain"
 ```
