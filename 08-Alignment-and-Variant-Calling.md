@@ -49,11 +49,21 @@ Setting | Description
 
 After aliging the reads to the reference and creating the SAM file we will use samtools to convert the SAM file to the binary BAM format, sort it, and index it.  
 
+Convert from SAM to BAM:
+
 ```Shell
 samtools view -Sb -F 4 CA.sam > CA.bam
+```
 
+Sort the BAM file by position:
+
+```Shell
 samtools sort -o CA_sorted.bam CA.bam
+```
 
+Indext the sorted BAM file:
+
+```Shell
 samtools index CA_sorted.bam
 ```
 
@@ -127,7 +137,7 @@ perl scripts/bcftools_filter.pl \
   2> GAS.bcftools_filter_log.txt
 ```
 
-## Section 4 - Alternative approach #2: Snippy
+## Section 4 - Alternative approach #1: Snippy
 
 [Snippy](https://github.com/tseemann/snippy) is a nice "all-in-one" pipeline for generating alignments and using those alignments to determine variants. If you supply a genbank file as the reference sequence, the program will also annnotate the variants, i.e. call synonymous, non-synonymous, or frameshift. This works well for single alignments and annotating variants, but is a little harder to work with for phylogenetic analyses of multiple sequences (YMMV).
 

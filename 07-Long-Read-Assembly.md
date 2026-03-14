@@ -123,7 +123,7 @@ _Commands_
 
 ```Shell
 quast CA.raven.fasta \
-  -r workhop_data/reference/B11220.fasta \
+  -r reference/B11220.fasta \
   -t 4 \
   --fungus
 ```
