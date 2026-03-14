@@ -21,18 +21,6 @@ I previously created an environment with necessary software
 micromamba activate phylogenetics_env
 ```
 
-*If you want to create the environment later somewhere else:*
-```
-micromamba create -c conda-forge -c bioconda -n phylogenetics_env \
-mafft \
-iqtree \
-treetime \
-hyphy
-```
-
-Or install using the <i>**phylogenetics.yaml**</i> file from the GitHub site: [condaenvs](https://github.com/NU-CPGME/ims_workshop_2025/tree/main/condaenvs)
-
-
 ### Exercises
 
 
@@ -70,7 +58,11 @@ Visualize each alignment with https://www.ncbi.nlm.nih.gov/projects/msaviewer/ p
 Now that we have covered the theoretical background behind phylogenetic tree inference, we are going to practice using the ML method. We will analyze the intra-host evolution of HIV-1 using data from a study performed by Liao et a. (_Co-evolution of a broadly neutralizing HIV-1 antibody and founder virus. Nature 497(7446):469-76, 2013. doi:10.1038/nature12053 PMID 23552890._) 
 
 ```
-iqtree2 -s phylogenetics/IntraHostHIVenvLiao2013_NoStop_subalign.fasta -T AUTO -B 1000 -pre phylogenetics/IntraHostHIVenvLiao2013_NoStop_subalign.fasta 
+iqtree \
+  -s phylogenetics/IntraHostHIVenvLiao2013_NoStop_subalign.fasta \
+  -T AUTO \
+  -B 1000 \
+  -pre phylogenetics/IntraHostHIVenvLiao2013_NoStop_subalign.fasta 
 ```
 
 We will visualize the tree with the online tool https://icytree.org/ by pasting directly the file or later in your own computer dowloading software such as [FigTree](http://tree.bio.ed.ac.uk/software/figtree/) 
@@ -83,7 +75,10 @@ To get exposed to selection analysis we will do a short exercise using Hyphy. We
 Use the Newick file: IntraHostHIVenvLiao2013_NoStop_subalign.fasta.treefile.nwk
 
 ```
-hyphy meme --alignment phylogenetics/IntraHostHIVenvLiao2013_NoStop_subalign.fasta --tree phylogenetics/IntraHostHIVenvLiao2013_NoStop_subalign.fasta.treefile.nwk --output hyphy_meme_IntraHostHIVenvLiao2013_NoStop_subalign
+hyphy meme \
+  --alignment phylogenetics/IntraHostHIVenvLiao2013_NoStop_subalign.fasta \
+  --tree phylogenetics/IntraHostHIVenvLiao2013_NoStop_subalign.fasta.treefile.nwk \
+  --output hyphy_meme_IntraHostHIVenvLiao2013_NoStop_subalign
 ```
 We can visualize the results using http://vision.hyphy.org
 
@@ -118,21 +113,41 @@ We will apply simple concepts of coalescence and phylodynamics to analyze the or
 
   2. Generate an ML tree as in **Exercise 2**
 ```
-iqtree2 -s phylogenetics/SARSCoV2_BA4_Aligned_NoRef.fasta -T AUTO -m GTR+F+R4 -alrt 1000 -pre phylogenetics/SARSCoV2_BA4_Aligned_NoRef.fasta
+iqtree \
+  -s phylogenetics/SARSCoV2_BA4_Aligned_NoRef.fasta \
+  -T AUTO \
+  -m GTR+F+R4 \
+  -alrt 1000 \
+  -pre phylogenetics/SARSCoV2_BA4_Aligned_NoRef.fasta
 ```
   *This tree takes long to run so we can use the output already available for the next step, but you can run it later.*
   
   3. Use the output and metadata including dates to generate a temporal tree and coalescence analysis using ML approach.
   
 ```
-treetime --confidence --relax 1.0 0.5 --aln phylogenetics/SARSCoV2_BA4_Aligned_NoRef.fasta --tree phylogenetics/SARSCoV2_BA4_Aligned_NoRef.fasta.treefile --dates phylogenetics/SARSCoV2_BA4.metadata.tsv --coalescent skyline --clock-filter 4 --clock-rate 0.0008 --clock-std-dev 0.0004 --branch-length-mode marginal --outdir timetree_out
+treetime \
+  --confidence \
+  --relax 1.0 0.5 \
+  --aln phylogenetics/SARSCoV2_BA4_Aligned_NoRef.fasta \
+  --tree phylogenetics/SARSCoV2_BA4_Aligned_NoRef.fasta.treefile \
+  --dates phylogenetics/SARSCoV2_BA4.metadata.tsv \
+  --coalescent skyline \
+  --clock-filter 4 \
+  --clock-rate 0.0008 \
+  --clock-std-dev 0.0004 \
+  --branch-length-mode marginal \
+  --outdir timetree_out
 ```
 
 
   4. Perform ML ancestral state reconstruction to analyze phylogeography.
 
 ```
-treetime mugration --tree timetree_out/timetree.nexus --states phylogenetics/SARSCoV2_BA4.metadata.tsv --attribute country --outdir mugration_out
+treetime mugration \
+  --tree timetree_out/timetree.nexus \
+  --states phylogenetics/SARSCoV2_BA4.metadata.tsv \
+  --attribute country \
+  --outdir mugration_out
 ```
 
 We will visualize the tree and perform initial analysis with ggtree in R in the next **R-Basics module**
