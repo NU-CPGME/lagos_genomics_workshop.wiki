@@ -92,6 +92,12 @@ Header field  |  Interpretation
 `RC:i` | Number of reads that were used in the polishing step
 `XO:i` | Was the sequence circularized? 0 = No, 1 = Yes
 
+> #### Alternative
+> If you have trouble assembling with raven, you can use the Flye assembler instead.
+> ```Shell
+> flye --nano-hq nanopore_reads/CA.fastq.gz -g 12m -t 4 -o flye
+> ```
+
 We can view the `CA.raven.gfa` in [Bandage](https://rrwick.github.io/Bandage/), a program for visualizing sequence assembly graphs. 
 
 ```Shell

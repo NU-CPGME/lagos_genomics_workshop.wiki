@@ -35,7 +35,7 @@ To align the *Candida auris* nanopore long reads we can use the program [minimap
 minimap2 \
   -x lr:hq -a \
   reference/B11220.fasta
-  CA.fastq.gz > CA.sam
+  nanopore_reads/CA.fastq.gz > CA.sam
 ```
 
 **Settings**
