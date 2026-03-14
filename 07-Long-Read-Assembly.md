@@ -38,7 +38,7 @@ For these exercises we will assemble and analyze the genome of a nanopore-sequen
 First we will use the [NanoPlot](https://github.com/wdecoster/NanoPlot) program to check the characteristics of the nanopore reads:
 
 ```Shell
-NanoPlot -t 4 -o nanoplot --fastq CA.fastq.gz
+NanoPlot -t 4 -o nanoplot --fastq nanopore_reads/CA.fastq.gz
 ```
 
 Open the `NanoPlot-report.html` file in the web browser.
@@ -54,7 +54,7 @@ We'll use Raven for our assembly as it is fast and simple.
 raven \
     -t 4 \
     -F CA.raven.gfa \
-    CA.fastq.gz \
+    nanopore_reads/CA.fastq.gz \
     > CA.raven.fasta
 ```
 
@@ -239,7 +239,7 @@ micromamba activate medaka_env
 unset PYTHONPATH
 
 medaka_consensus \
-    -i CA.fastq.gz \
+    -i nanopore_reads/CA.fastq.gz \
     -d CA.raven.fasta \
     -o CA_medaka \
     -t 4 \
