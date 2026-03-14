@@ -34,7 +34,7 @@ To align the *Candida auris* nanopore long reads we can use the program [minimap
 ```Shell
 minimap2 \
   -x lr:hq -a \
-  reference/B11220.fasta
+  reference/B11220.fasta \
   nanopore_reads/CA.fastq.gz > CA.sam
 ```
 
@@ -127,7 +127,7 @@ perl scripts/bcftools_filter.pl \
   2> GAS.bcftools_filter_log.txt
 ```
 
-## Section 4 - Alternative approach: Snippy
+## Section 4 - Alternative approach #2: Snippy
 
 [Snippy](https://github.com/tseemann/snippy) is a nice "all-in-one" pipeline for generating alignments and using those alignments to determine variants. If you supply a genbank file as the reference sequence, the program will also annnotate the variants, i.e. call synonymous, non-synonymous, or frameshift. This works well for single alignments and annotating variants, but is a little harder to work with for phylogenetic analyses of multiple sequences (YMMV).
 
@@ -167,6 +167,33 @@ Extension | Description
 .log | A log file with the commands run and their outputs
 
 To view the Snippy html output, you can download it from the GitHub site here: [snippy output](https://github.com/NU-CPGME/ims_workshop_2025/tree/main/example_output/snippy)
+
+
+## Section 5 - Alternative approach #2: Breseq
+
+[Breseq](https://barricklab.org/twiki/bin/view/Lab/ToolsBacterialGenomeResequencing) is another program that aligns reads to a reference genome sequence, identifies variants, and annotates them. The program was designed to compare very closely-related isolates from evolution experiments, but is still useful for identifying mutations.
+
+```Shell
+breseq \
+  -r reference/GAS_NGAS638.gbk \
+  -j 4 \
+  --brief-html-output \
+  -o breseq \
+  illumina_reads/GAS_1.fastq.gz illumina_reads/GAS_2.fastq.gz
+```
+
+Setting | Description
+--- | ---
+`-r` | Genome sequence to use as an alignment reference. Can be fasta or genbank file.
+`-j` | Number of compute cores to use.
+`-o` | Name of the directory the output files will go into.
+`--brief-html-output` | produces less detailed results, but runs much faster
+
+Results are located at `breseq/output/index.html` folder and can be viewed in a web browser (i.e. Firefox). 
+
+```Shell
+firefox breseq/output/index.html 
+```
 
 ---
 
