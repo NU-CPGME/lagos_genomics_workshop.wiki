@@ -30,11 +30,11 @@ The **cons** are that for this workshop we will be limiting the memory and stora
 * Preferred: 64-bt Intel or AMD x86 processor, at least 2 GHz recommended
 * Alternative: ARM "Silicon" processor (i.e. 2020 or newer Macs)
 
-**Memory**: Minimum of 4 Gb (8 Gb or more preferred)
+**Memory**: Minimum of 8 Gb (more preferred)
 
-**Hard disk space**: Minimum of 40 Gb of free space
+**Hard disk space**: Minimum of 50 Gb of free space
 
-**Connectivity**: We will use a minimum of network connectivity  throughout the workshop for access to online syllabus materials and example data downloading.  
+**Connectivity**: We will use a minimum of network connectivity  throughout the workshop for access to online syllabus materials and to download some small example files.  
 
 ## Virtualization software
 
@@ -46,8 +46,7 @@ OTHER OPTIONS (PAID):
 <a href="https://www.vmware.com/products/workstation-player.html"><img src="images/vmware_wp.png" width="40"/>**VMWare Workstation Player**</a> (PC or Linux) OR <a href="https://www.vmware.com/products/fusion/fusion-evaluation.html"><img src="images/vmware_f.png" width="40"/>**VMWare Fusion**</a> (Macs)
 
 > [!WARNING]
-> If you have a newer Mac with a Silicon chip (M1/M2/M3) then Virtual Box may not work on your system. Try an installation and if it doesn't work, instead use [UTM](https://mac.getutm.app/) following the [instructions below](#utm-instructions-mac-silicon-).  
-> Install UTM from Github using the following link: <a href="https://github.com/utmapp/UTM/releases/latest/download/UTM.dmg"><img src="images/utm.png" width="60"/>**UTM**</a>
+> <a href="https://github.com/utmapp/UTM/releases/latest/download/UTM.dmg"><img src="images/utm.png" width="60"/></a>The virual machine created for this workshop will not work in **UTM**. If you have a Mac with a Silicon ARM chip (M1/M2/M3/M4/M5), you will need to use VirtualBox : 
 
 ### Enabling Virtualization on Windows
 
@@ -69,22 +68,17 @@ We are using the Linux operating system for all activities in this workshop. Nea
 > There are many different "distributons" or "flavors" of Linux with different characterisitcs and features. For this workshop we will be using [Lubuntu](https://lubuntu.me/) as it is very minimal and runs more smoothly in a VM than a more fully-featured Linux distribution like the more popular [Ubuntu](https://ubuntu.com/desktop), for example. 
 
 1. Copy the "PathoGen-2026.ova" file to your computer. 
+    
+    > If you have an ARM processor (Mac Silicon), load the PathoGen-2026-ARM.ova file instead
 
 2. In VirtualBox click File > Import Appliance and navigate to the PathoGen-2026.ova file. 
 
 3. Click the green arrow ("Start") to boot the virtual machine. 
 
+4. If you are asked to log in, use the following credentials:
 
-## UTM Instructions (Mac Silicon) <img src="images/utm.png" width="60">
-
-1. Copy the "PathoGen-2026.utm" file to your computer.
-
-2. In UTM click File > Open and navigate to the file. 
-
-3. Click the "Play" button next to the PathoGen-2026 icon in the left side bar.
-
-
-In both cases the username is "pathogen" and the password is "workshop"
+* Username: **pathogen**
+* Password: **workshop**
 
 
 **[Back to table of contents](Home)**
