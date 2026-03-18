@@ -49,12 +49,12 @@ A more complicated example:
 > Leading spaces on the lines between the `do` and `done` statements have added for readability only. They are optional.
 
 ```Shell
-for file in Ecoli.fasta Kleb.fasta 
+cd ~
+for file in B11220.fasta GAS_NGAS638.fasta 
 do
     echo "Working on $file"
-    quast $file > $file.quast.txt
-    head -n 5 $file.quast.txt >> all_results.txt
-    mv $file finished/
+    head -n 5 reference/$file >> Documents/top_lines.txt
+    wc -l reference/$file >> Documents/line_counts.txt
 done
 ```
 
@@ -63,7 +63,7 @@ You can also use the wildcard symbol `*` to auto-generate a variable list instea
 For example, if you have several files ending with the .fasta suffix in a directory named "genomes" and you want to run the same command on all of them, you could start your loop with:
 
 ```Shell
-for i in genomes/*.fasta
+for i in reference/*.fasta
 do
 [etc.]
 ```
@@ -179,9 +179,9 @@ This construction can be very useful in bash loops, for example, when we want to
 For example:
 
 ```Shell
-for input in file1.fastq file2.fastq file3.fastq
+for input in reference/*.fasta
 do
-    prefix=` echo $input | perl -pe "s/.fastq//" `
+    prefix=` echo $input | perl -pe "s/.fasta//" `
     echo "$prefix.txt"
 done
 ```
