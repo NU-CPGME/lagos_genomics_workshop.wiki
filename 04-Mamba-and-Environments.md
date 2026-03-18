@@ -13,8 +13,7 @@
 
 For a nice introduction to the basic functionality and commands of Mamba/Conda (essentially the same for both), see [this tutorial](https://towardsdatascience.com/a-guide-to-conda-environments-bc6180fc533) or [here](https://docs.conda.io/projects/conda/en/latest/index.html) for more detail. 
 
-# Section 0 [OPTIONAL] - Download and install mamba or micromamba on your own computer:
-<summary><i>Click here for instructions on local mamba installation</i></summary>
+<summary><i>Click here for instructions on how to install mamba on your personal computer.  <strong>NOT NEEDED FOR THIS WORKSHOP</strong> </i></summary>
 <details>
 
 >If you ever find yourself wanting to run analyses on your own computer or a local workstation, you should install Mamba locally. You can either use [micromamba](https://mamba.readthedocs.io/en/latest/installation/micromamba-installation.html) which is a very stippped down, easy to install, and fast version of Mamba, or the [full Mamba](https://mamba.readthedocs.io/en/latest/installation/mamba-installation.html). 
