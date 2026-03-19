@@ -21,17 +21,47 @@ This section will introduce you to basic operations in the command line.
 
 ## Section 2.1 `ls`
 
-The `ls` command is used to list the contents of a directory. If you use the `ls -l` command, you'll get more information about the contents such as whether an item is a file or directory and how big the file is, etc.
+The `ls` command is used to list the contents of a directory. 
 
+```Shell
+ls
+```
+
+If you use the `ls -l` command, you'll get more information such as whether an item is a file or directory and how big the file is, etc.
+
+```Shell
+ls -l
+```
+
+To get the file size results in a more "human readable" format, just add an `h` to the option
+
+```Shell
+ls -lh
+```
 
 ## Section 2.2 `cd`
 
 The `cd` command is used to change directories. 
 
 * If you type `cd <directory name>` you'll move into that directory
+
+```Shell
+cd Documents
+```
+
 * You can use `cd ..` (two periods) to move back up one directory
+
+```Shell
+cd ..
+```
+
 * You can move down multiple directories by listing the path you'd like to take. For example:`cd directory1/directory2/directory3` 
 * Most terminal programs will allow you to drag a file or folder into the terminal. So if you'd like to cd into a folder in your Finder window, for example, you can type `cd ` (followed by a space) in your terminal, then use your mouse to drag the folder into the Terminal window and hit Enter. 
+* To return to your home directory from anywhere use `cd` with the tilde `~` character
+
+```Shell
+cd ~
+```
 
 ## Section 2.3 `pwd`
 
@@ -39,40 +69,55 @@ The `pwd` command will tell you your **p**resent **w**orking **d**irectory. Help
 
 ## Section 2.4 `mkdir`
 
-The `mkdir` command will create a new directory. For example, if you want to create a directory called "output" in your current directory, just type `mkdir output`
+The `mkdir` command will create a new directory. To create a directory called "example" in your current directory:
 
-## Section 2.5 `cat`
+```Shell
+mkdir example
+```
 
-The `cat` command is short for "concatenate" and can be used to join files together, but it can also be used to display a text-based file to your terminal window. Careful, this command dumps the entire contents of the file to your Terminal so if it's a large file (like a genome sequence file, for example), it could take a while to print everything. Unless the file you are looking at is very short, you may be better off using `less` (described below).
-
-## Section 2.6 `cp`
+## Section 2.5 `cp`
 
 This is the copy function. It allows you to make a copy of a file with a new name and/or in a new locataion. The usage is: 
 
-```
-cp <original file name> <new file name>
+`cp <original file name> <new file name>`
+
+To copy a file and give it a new name:
+
+```Shell
+cp SRR_Acc_List.txt my_list.txt
 ```
 
-## Section 2.7 `mv`
+To copy a file into a different directory (`Documents`) and keep the name the same:
 
-The `mv` function can be used either for moving a file or directory to a new location or to rename a file or directory. The usage for moving the file is:
-
-```
-mv <current file location> <new file location>
-```
-Usage for renaming the file is:
-
-```
-mv <file> <new_file_name>
+```Shell
+cp my_list.txt Documents/
 ```
 
-## Section 2.8 `ln`
+## Section 2.6 `mv`
+
+The `mv` function can be used either for moving a file or directory to a new location or to rename a file or directory, or both. The usage for moving the file is:
+
+`mv <current file location> <new file location>`
+
+```Shell
+mv my_list.txt example/
+```
+
+Or use `mv` to rename a file:
+
+`mv <file> <new_file_name>`
+
+```Shell
+mv example/my_list.txt example/list_copy.txt
+```
+
+## Section 2.7 `ln`
 
 The `ln` function creates a symbolic link or "symlink" of a file or directory. This creates a pointer to a file's location, like an alias. This allows you to make "copies" of a file or directory in a new place without taking up disk space.
 
 Usage is:
 
-```
+```Shell
 ln -s <path to original file> <name and location of new file>
 ``` 
 
@@ -80,14 +125,20 @@ If you leave out the second argument, the symlink will be created in your curren
 
 Be careful with symbolic links. If the original file that the symlink is pointing to moves or is deleted, the symlink will become non-functional. Similarly, moving the symlink to another directory may result in it becoming non-functional.
 
-Let's create a symbolic link in your home directory (`/home/pathogen` or `~`) to the workshop project folder so you'll have easy access for later:
+Let's create a symbolic link in your home directory (`/home/pathogen` or `~`) to one of the reference genome sequences.
 
-```
+```Shell
 cd ~
-ln -s /projects/e32825
+ln -s reference/B11220.fasta auris.fasta
 ```
 
-## Section 2.9 `rm`
+To see the source of a symbolic link, use the `ls -l` command:
+
+```Shell
+ls -l auris.fasta
+```
+
+## Section 2.8 `rm`
 
 `rm` deletes files or folder
 
@@ -96,11 +147,27 @@ ln -s /projects/e32825
 
 Usage:
 
-```
-rm <file to be deleted>
+`rm <file to be deleted>`
 
-rm -r <directory to be deleted>
+```Shell
+rm example/list_copy.txt
 ```
+
+`rm -r <directory to be deleted>`
+
+```Shell
+rm -r example
+```
+
+## Section 2.9 `cat`
+
+The `cat` command is short for "concatenate" and can be used to join files together, but it can also be used to display a text-based file to your terminal window. 
+
+```Shell
+cat SRR_Acc_List.txt
+```
+
+Careful, this command dumps the entire contents of the file to your Terminal so if it's a large file (like a genome sequence file, for example), it could take a while to print everything. Unless the file you are looking at is very short, you may be better off using `less` (described below).
 
 ## Section 2.10 `less`
 
@@ -110,14 +177,16 @@ The `less` command allows you to look at the contents of a file in your Terminal
 * Use the **arrow keys** to scroll up or down one line at a time or use the **space bar** to scroll down several lines at a time 
 * To exit the `less` screen, hit the `q` key (without shift)
 
+```Shell
+less auris.fasta
+```
+
 ## Section 2.11 `head` and `tail`
 
 The `head` command will print the first few lines of a file and the `tail` command will print the last few lines of a file. 
 
-Usage: 
-
 ```Shell
-head file.txt
+head auris.fasta
 ```
 
 The default is to output the first or last 10 lines. You can control the number of lines output by `head` or `tail` with the `-n` option.
@@ -125,7 +194,7 @@ The default is to output the first or last 10 lines. You can control the number 
 For example, to output the last 5 lines of a file:
 
 ```Shell
-tail -n 5 file.txt
+tail -n 5 auris.fasta
 ```
 
 ## Section 2.12 `wc`
@@ -137,7 +206,7 @@ To output the number of lines in a file, use the `-l` option:
 Example:
 
 ```Shell
-wc -l file.txt
+wc -l auris.fasta
 ```
 
 Character counts can be output with `-c` and word counts with `-w`.
@@ -189,7 +258,7 @@ The `tee` command, when used with `|` pipe, allows you to write STDOUT to the te
 Usage:  
 
 ```Shell
-ls -l | tee file.txt
+ls -l | tee list.txt
 ```
 
 ## Section 2.16 `echo`
@@ -233,6 +302,10 @@ Gzip compression software is not necessarily a standard program, but is so widel
 * To take a quick peek at a gzipped file, you can string a few commands together. For a read file named "reads_1.fastq.gz" you use this command: `gzip -cd reads_1.fastq.gz | less`. The `-cd` setting is actually two settings together, `-d` to decompress (rather than the default compress) and `-c` tells the program to output the decompressed file to the Terminal. You can then pipe that output to `less`.
 * An alternative to `gzip -cd` is the `zcat` command which works the same as `cat`, but for gzipped files. (`zcat` comes standard on Lubuntu, but is not found on all other systems)  
 
+```Shell
+gzip -cd nanopore_reads/CA.fastq.gz
+```
+
 ## Section 3.2 `nano`
 
 Most Linux distributions and Macs have one or more built-in file editors for the command line. One example is VIM. But we're going to talk about another one called `nano`. This is useful for quickly creating or editing small text-based files.
@@ -242,7 +315,7 @@ Most Linux distributions and Macs have one or more built-in file editors for the
 Usage:
 
 ```
-nano <file>
+nano Documents/my_list.txt
 ```
 
 If the file exists, `nano` will open it. If it doesn't exist, it will open a blank file that will save to the given file name when you close `nano`.
@@ -253,29 +326,6 @@ Some useful commands in `nano`
 
 * Ctrl-k: Delete a line. 
 * Ctrl-x: Exit `nano`
-
-## Section 3.4 `nano` syntax highlighting
-
-If you are editing files in `nano` it is nice to be able to have syntax highlighting available. Syntax highlighting, or syntax coloring, is used to distinguish parts of source code using color. It can draw attention to syntax errors or other problems with code. It's also a bit prettier!
-
-Without syntax highlighting:
-
-<img src="images/without_sh.png">
-
-With syntax highlighting:
-
-<img src="images/with_sh.png"> 
-
-To use syntax highlighting for nano, you can install [nanorc](https://github.com/scopatz/nanorc). 
-
-```
-curl https://raw.githubusercontent.com/scopatz/nanorc/master/install.sh | sh
-
-echo "include $install_path/*.nanorc" >> ~/.nanorc
-```
-
-If you ever want to go back to boring nano, then just delete the .nanorc file: `rm ~/.nanorc` and reboot. 
-
 
 ---
 

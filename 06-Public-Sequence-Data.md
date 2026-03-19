@@ -11,7 +11,7 @@
 
 For genome or gene sequence information, use [NCBI Datasets](https://www.ncbi.nlm.nih.gov/datasets/docs/v2/command-line-tools/download-and-install/). Use a web browser to find sequence information on NCBI [Genomes](https://www.ncbi.nlm.nih.gov/home/genomes/), [Taxonomy](https://www.ncbi.nlm.nih.gov/taxonomy), or other databases. 
 
-## Section 4.1 -  Genome download instructions (Genbank)
+## Section 6.1 -  Genome download instructions (Genbank)
 
 <a href="https://www.ncbi.nlm.nih.gov/datasets/genome/"><img src="images/ncbi-genomes.png"></a>
 
@@ -33,7 +33,7 @@ datasets download genome taxon "Human respiratory syncytial virus" \
   --filename RSV.zip
 ```
 
-## Section 4.2 - Sequence read download instructions (SRA)
+## Section 6.2 - Sequence read download instructions (SRA)
 
 Online instructions here: [https://www.ncbi.nlm.nih.gov/sra/docs/sradownload/](https://www.ncbi.nlm.nih.gov/sra/docs/sradownload/)
 

@@ -1,0 +1,100 @@
+**March, 2026**
+
+*Egon A. Ozer, MD PhD (<e-ozer@northwestern.edu>)*  
+*Ramon Lorenzo Redondo, PhD (<ramon.lorenzo@northwestern.edu>)*  
+*Judd F. Hulquist, PhD (<judd.hultquist@northwestern.edu>)*  
+*Lacy M. Simons, MPH (<lacy.simons@northwestern.edu>)*  
+
+---
+
+# Sequence Data Exercise
+
+### Nanopore sequencing run
+
+During the workshop this week you learned how to isolate genomic DNA, prepare sequencing libraries, and load and run the MinION sequencer. 
+
+Here are some summaries of the sequencing run taken from the MinION about 5 hours into the run:
+
+**Sequence output over time**
+<img src="images/kp_np_output.jpeg" width="80%" style="display: block; margin: 0 auto">
+
+**Amount of sequence by read length**
+<img src="images/kp_np_reads.jpeg" width="80%" style="display: block; margin: 0 auto">
+
+**Read qualty scores**
+<img src="images/kp_np_quality.jpeg" width="80%" style="display: block; margin: 0 auto">
+
+**Barcode distributions**
+<img src="images/kp_np_barcodes.jpeg" width="80%" style="display: block; margin: 0 auto">
+
+### Exercies 
+
+Using the sequencing reads of one of the four isolates with the highest number of reads (barcode 04), please run the following analyses:
+
+
+1. In Terminal, create a new directory in your home folder named `exercise`
+
+<br>
+
+2. Copy the sequence read file `KP.fastq.gz` from one of the USB drives into the `exercise` folder
+
+    1. Devices > USB > General UDisk
+    2. In the popup click "Cancel"
+    3. In the terminal type:
+    ```Shell
+    rsync -aP /media/pathogen/WORKSHOP/KP.fastq.gz /home/pathogen/ex_test/
+    ```
+    4. Eject the disk after the transfer finishes  
+
+<br>
+
+3. In Terminal, change directory into the `exercise` folder
+
+<br>
+
+4. Download the *Klebsiella pneumoniae* reference genome sequence of strain HS11286 (accession number `GCF_000240185.1`) from NCBI using the `datasets` command.
+
+    > [!TIP]
+    > Activate the `ncbi_datasets_env` environment
+
+    * Download the genome sequence file and Genbank annotated sequence file using the `--include genome` option
+    * Save the zipped directory as `KPref.zip`
+    * Decompress the downloaded zip file with the `unzip` command
+
+<br>
+
+5. Use `NanoPlot` to check the sequence read set.
+
+    > [!TIP]
+    > Activate the `assembly_env` environment
+
+    >  * What is the mean read length?
+    >  * How many reads are there? 
+    >  * What is the total number of bases in the reads? 
+    >  * If the approximate genome size of the organism is 5.5 million bases, what is the average read coverage of the genome based on these results?
+
+<br>
+
+6. Assemble filtered read sequences using `raven`, but remove the `--fungus` option from the command.
+
+   > * How many total sequences are in the assmbly? 
+   > * How many sequences are circular vs linear?
+
+<br>
+
+7. View the assembly gfa file in `Bandage`
+
+<br>
+
+8. Check assembly quality using `quast` relative to the reference genome sequence you downloaded in step 4 above found in the `ncbi_dataset/data/GCF_000240185.1` directory.
+
+    > * What is the total genome size? 
+    > * What is the average percent GC content?
+
+<br>
+
+9. Find the 16S rRNA gene sequence using `barrnap` (use `--kingdom bac` instead of `--kingdom euk` in the command) and identify the species using the BLAST 16S ribosomal RNA database
+
+
+
+

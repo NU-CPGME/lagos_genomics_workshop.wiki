@@ -41,14 +41,22 @@ First we will use the [NanoPlot](https://github.com/wdecoster/NanoPlot) program 
 NanoPlot -t 4 -o nanoplot --fastq nanopore_reads/CA.fastq.gz
 ```
 
-Open the `NanoPlot-report.html` file in the web browser.
+Open the `NanoPlot-report.html` file in the Firefox web browser:
+
+```Shell
+firefox nanoplot/NanoPlot-report.html
+```
 
 <img src="images/nanoplot.png">
 
 
 ## Section 2 - Generate a *de novo* assembly
 
+
 We'll use Raven for our assembly as it is fast and simple.  
+
+> [!CAUTION]
+> This section will only work on Intel-based computers. The Raven conda package for ARM / Silicon processor systems is non-functional; use Flye for assembly instead. 
 
 ```Shell
 raven \
