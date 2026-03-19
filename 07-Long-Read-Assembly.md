@@ -25,7 +25,7 @@ These each have their pros and cons which are outside of the scope of this works
 For these exercises we will assemble and analyze the genome of a nanopore-sequenced *Candidozyma auris* isolate [SI-CAU-1199](https://www.ncbi.nlm.nih.gov/sra/SRR32957671) previously downloaded from NCBI SRA. These reads were sequenced on an Oxford Nanopore PromethION P2 Solo and basecalling was performed using the SUP (super accuracy) model in Guppy.
 
 > [!NOTE]
-> [Filtlong]()https://github.com/rrwick/Filtlong was used to downsample the reads to about 40x for this workshop.
+> [Filtlong](https://github.com/rrwick/Filtlong) was used to downsample the reads to about 40x for this workshop.
 
 ## Section 1 - Assess nanopore read quality
 
