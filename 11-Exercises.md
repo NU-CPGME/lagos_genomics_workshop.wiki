@@ -52,10 +52,7 @@ Using the sequencing reads of one of the four isolates with the highest number o
 
 <br>
 
-4. Download the *Klebsiella pneumoniae* reference genome sequence of strain HS11286 (accession number `GCF_000240185.1`) from NCBI using the `datasets` command.
-
-> [!TIP]
-> Activate the `ncbi_datasets_env` environment
+4. Download the *Klebsiella pneumoniae* reference genome sequence of strain HS11286, accession number `GCF_000240185.1`, from NCBI using the `datasets` command. (Activate the `ncbi_datasets_env` environment)
 
     * Download the genome sequence file and Genbank annotated sequence file using the `--include genome` option
     * Save the zipped directory as `KPref.zip`
@@ -63,10 +60,8 @@ Using the sequencing reads of one of the four isolates with the highest number o
 
 <br>
 
-5. Use `NanoPlot` to check the sequence read set.
+5. Use `NanoPlot` to check the sequence read set. (Activate the `assembly_env` environment) 
 
-> [!TIP]
-> Activate the `assembly_env` environment
 
     >  * What is the mean read length?
     >  * How many reads are there? 
