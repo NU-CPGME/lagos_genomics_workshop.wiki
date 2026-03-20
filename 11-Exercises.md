@@ -127,6 +127,16 @@ iv. Eject the disk after the transfer finishes
 
 #### 8. Check assembly quality using `quast` relative to the reference genome sequence you downloaded in step 4 above found in the `ncbi_dataset/data/GCF_000240185.1` directory.
 
+<summary><i>Hint: </i></summary>
+<details>
+
+> See [this section](https://github.com/NU-CPGME/lagos_genomics_workshop/wiki/07-Long-Read-Assembly#section-3---assembly-characteristics) on the **Long Read Assembly** page for the commands. Remember to change the path to the assembly sequence file you just generated.
+>
+
+</details>
+
+<br>
+
 **Questions:**
 * What is the total genome size? 
 * What is the average percent GC content?
@@ -136,6 +146,14 @@ iv. Eject the disk after the transfer finishes
 #### 9. **BONUS**: Find the 16S rRNA gene sequence using `barrnap` and identify the species using the BLAST 16S ribosomal RNA database
 
 * Use `--kingdom bac` instead of `--kingdom euk` in the command
+
+<summary><i>Hint: </i></summary>
+<details>
+
+> See [this section](https://github.com/NU-CPGME/lagos_genomics_workshop/wiki/07-Long-Read-Assembly#step-4---species-identification) on the **Long Read Assembly** page for the commands. On the BLAST page, select the "16S ribosomal RNA sequences" database. 
+>
+
+</details>
 
 
 
