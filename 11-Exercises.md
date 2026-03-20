@@ -40,6 +40,8 @@ Using the sequencing reads of one of the four isolates with the highest number o
 >Use the `mkdir` command to create `~/exercise`
 >
 
+</details>
+
 <br>
 
 2. Copy the sequence read file `KP.fastq.gz` from one of the USB drives into the `exercise` folder
@@ -62,6 +64,8 @@ Using the sequencing reads of one of the four isolates with the highest number o
 >Use the `cd` command to move into the `~/exercise` directory
 >
 
+</details>
+
 <br>
 
 4. Download the *Klebsiella pneumoniae* reference genome sequence of strain HS11286, accession number `GCF_000240185.1`, from NCBI using the `datasets` command. (Activate the `ncbi_datasets_env` environment)
@@ -80,6 +84,7 @@ Using the sequencing reads of one of the four isolates with the highest number o
 > See [this section](https://github.com/NU-CPGME/lagos_genomics_workshop/wiki/07-Long-Read-Assembly#section-1---assess-nanopore-read-quality) on the **Long Read Assembly** page for the commands. Remember to change the path to the read file from `nanopore_reads/CA.fastq.gz` to `KP.fastq.gz`
 >
 
+</details>
 
 **Questions:**
 >  * What is the mean read length?
