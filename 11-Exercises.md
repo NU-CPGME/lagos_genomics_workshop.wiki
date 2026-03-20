@@ -32,7 +32,9 @@ Here are some summaries of the sequencing run taken from the MinION about 5 hour
 Using the sequencing reads of one of the four isolates with the highest number of reads (barcode 04), please run the following analyses:
 
 
-1. In Terminal, create a new directory in your home folder named `exercise`
+1. In Terminal, create a new directory in your home folder named `exercise`. 
+
+
 
 <br>
 
@@ -62,7 +64,7 @@ Using the sequencing reads of one of the four isolates with the highest number o
 
 5. Use `NanoPlot` to check the sequence read set. (Activate the `assembly_env` environment) 
 
-
+    **Questions:**
     >  * What is the mean read length?
     >  * How many reads are there? 
     >  * What is the total number of bases in the reads? 
@@ -72,23 +74,25 @@ Using the sequencing reads of one of the four isolates with the highest number o
 
 6. Assemble filtered read sequences using `raven`, but remove the `--fungus` option from the command.
 
-   > * How many total sequences are in the assmbly? 
-   > * How many sequences are circular vs linear?
+    **Questions:**  
+    > * How many total sequences are in the assmbly? 
+    > * How many sequences are circular vs linear?
 
 <br>
 
-7. View the assembly gfa file in `Bandage`
+7. View the assembly gfa file in `Bandage`. 
 
 <br>
 
 8. Check assembly quality using `quast` relative to the reference genome sequence you downloaded in step 4 above found in the `ncbi_dataset/data/GCF_000240185.1` directory.
 
+    **Questions:**
     > * What is the total genome size? 
     > * What is the average percent GC content?
 
 <br>
 
-9. Find the 16S rRNA gene sequence using `barrnap` (use `--kingdom bac` instead of `--kingdom euk` in the command) and identify the species using the BLAST 16S ribosomal RNA database
+9. BONUS: Find the 16S rRNA gene sequence using `barrnap` (use `--kingdom bac` instead of `--kingdom euk` in the command) and identify the species using the BLAST 16S ribosomal RNA database
 
 
 
