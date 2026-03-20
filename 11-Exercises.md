@@ -50,9 +50,9 @@ Using the sequencing reads of one of the four isolates with the highest number o
 
 #### 2. Copy the sequence read file `KP.fastq.gz` from one of the USB drives into the `exercise` folder
 
-i. Devices > USB > General UDisk
-ii. In the popup click "Cancel"
-iii. In the terminal type:
+i. Devices > USB > General UDisk 
+ii. In the popup click "Cancel"  
+iii. In the terminal type:  
 ```Shell
 rsync -aP /media/pathogen/WORKSHOP/KP.fastq.gz /home/pathogen/exercise/
 ```
@@ -116,7 +116,7 @@ iv. Eject the disk after the transfer finishes
 <br>
 
 **Questions:**  
-* How many total sequences are in the assmbly? 
+* How many total sequences are in the assembly? 
 * How many sequences are circular vs linear?
 
 <br>
