@@ -13,7 +13,7 @@
 
 During the workshop this week you learned how to isolate genomic DNA, prepare sequencing libraries, and load and run the MinION sequencer. 
 
-Here are some summaries of the sequencing run taken from the MinION about 5 hours into the run:
+Here are some summaries of the sequencing run taken from the MinION about **5 hours** into the run:
 
 **Sequence output over time**
 
