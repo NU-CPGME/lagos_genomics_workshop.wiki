@@ -32,9 +32,13 @@ Here are some summaries of the sequencing run taken from the MinION about 5 hour
 Using the sequencing reads of one of the four isolates with the highest number of reads (barcode 04), please run the following analyses:
 
 
-1. In Terminal, create a new directory in your home folder named `exercise`. 
+1. In Terminal, create a new directory in your home directory named `exercise`. 
 
+<summary><i>Hint: </i></summary>
+<details>
 
+>Use the `mkdir` command to create `~/exercise`
+>
 
 <br>
 
@@ -50,7 +54,13 @@ Using the sequencing reads of one of the four isolates with the highest number o
 
 <br>
 
-3. In Terminal, change directory into the `exercise` folder
+3. In Terminal, change directory into the `exercise` directory
+
+<summary><i>Hint: </i></summary>
+<details>
+
+>Use the `cd` command to move into the `~/exercise` directory
+>
 
 <br>
 
@@ -64,11 +74,18 @@ Using the sequencing reads of one of the four isolates with the highest number o
 
 5. Use `NanoPlot` to check the sequence read set. (Activate the `assembly_env` environment) 
 
-    **Questions:**
-    >  * What is the mean read length?
-    >  * How many reads are there? 
-    >  * What is the total number of bases in the reads? 
-    >  * If the approximate genome size of the organism is 5.5 million bases, what is the average read coverage of the genome based on these results?
+<summary><i>Hint: </i></summary>
+<details>
+
+> See [this section](https://github.com/NU-CPGME/lagos_genomics_workshop/wiki/07-Long-Read-Assembly#section-1---assess-nanopore-read-quality) on the **Long Read Assembly** page for the commands. Remember to change the path to the read file from `nanopore_reads/CA.fastq.gz` to `KP.fastq.gz`
+>
+
+
+**Questions:**
+>  * What is the mean read length?
+>  * How many reads are there? 
+>  * What is the total number of bases in the reads? 
+>  * If the approximate genome size of the organism is 5.5 million bases, what is the average read coverage of the genome based on these results?
 
 <br>
 
