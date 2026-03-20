@@ -38,13 +38,13 @@ Using the sequencing reads of one of the four isolates with the highest number o
 
 1. In Terminal, create a new directory in your home directory named `exercise`. 
 
-<summary><i>Hint: </i></summary>
-<details>
+    <summary><i>Hint: </i></summary>
+    <details>
 
->Use the `mkdir` command to create `~/exercise`
->
+    >Use the `mkdir` command to create `~/exercise`
+    >
 
-</details>
+    </details>
 
 <br>
 
@@ -62,13 +62,13 @@ Using the sequencing reads of one of the four isolates with the highest number o
 
 3. In Terminal, change directory into the `exercise` directory
 
-<summary><i>Hint: </i></summary>
-<details>
+    <summary><i>Hint: </i></summary>
+    <details>
 
->Use the `cd` command to move into the `~/exercise` directory
->
+    >Use the `cd` command to move into the `~/exercise` directory
+    >
 
-</details>
+    </details>
 
 <br>
 
@@ -82,13 +82,13 @@ Using the sequencing reads of one of the four isolates with the highest number o
 
 5. Use `NanoPlot` to check the sequence read set. (Activate the `assembly_env` environment)   
 
-<summary><i>Hint: </i></summary>
-<details>
+    <summary><i>Hint: </i></summary>
+    <details>
 
-> See [this section](https://github.com/NU-CPGME/lagos_genomics_workshop/wiki/07-Long-Read-Assembly#section-1---assess-nanopore-read-quality) on the **Long Read Assembly** page for the commands. Remember to change the path to the read file from `nanopore_reads/CA.fastq.gz` to `KP.fastq.gz`
->
+    > See [this section](https://github.com/NU-CPGME/lagos_genomics_workshop/wiki/07-Long-Read-Assembly#section-1---assess-nanopore-read-quality) on the **Long Read Assembly** page for the commands. Remember to change the path to the read file from `nanopore_reads/CA.fastq.gz` to `KP.fastq.gz`
+    >
 
-</details>   
+    </details>   
 
 **Questions:**
 * What is the mean read length?
@@ -99,6 +99,16 @@ Using the sequencing reads of one of the four isolates with the highest number o
 <br>
 
 6. Assemble filtered read sequences using `raven`, but remove the `--fungus` option from the command.
+
+    <summary><i>Hint: </i></summary>
+    <details>
+
+    > See [this section](https://github.com/NU-CPGME/lagos_genomics_workshop/wiki/07-Long-Read-Assembly#section-2---generate-a-de-novo-assembly) on the **Long Read Assembly** page for the commands. Remember to change the path to the read file from `nanopore_reads/CA.fastq.gz` to `KP.fastq.gz`. You can change the output file names, too, if you would like.
+    >
+
+    </details> 
+
+
 
 **Questions:**  
 * How many total sequences are in the assmbly? 
