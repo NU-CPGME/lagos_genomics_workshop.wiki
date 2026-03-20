@@ -50,7 +50,7 @@ Using the sequencing reads of one of the four isolates with the highest number o
 
 #### 2. Copy the sequence read file `KP.fastq.gz` from one of the USB drives into the `exercise` folder
 
-i. Devices > USB > General UDisk 
+i. Devices > USB > General UDisk  
 ii. In the popup click "Cancel"  
 iii. In the terminal type:  
 ```Shell
