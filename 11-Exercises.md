@@ -16,15 +16,19 @@ During the workshop this week you learned how to isolate genomic DNA, prepare se
 Here are some summaries of the sequencing run taken from the MinION about 5 hours into the run:
 
 **Sequence output over time**
+
 <img src="images/kp_np_output.jpeg" width="80%" style="display: block; margin: 0 auto">
 
 **Amount of sequence by read length**
+
 <img src="images/kp_np_reads.jpeg" width="80%" style="display: block; margin: 0 auto">
 
 **Read qualty scores**
+
 <img src="images/kp_np_quality.jpeg" width="80%" style="display: block; margin: 0 auto">
 
 **Barcode distributions**
+
 <img src="images/kp_np_barcodes.jpeg" width="80%" style="display: block; margin: 0 auto">
 
 ### Exercies 
@@ -76,7 +80,7 @@ Using the sequencing reads of one of the four isolates with the highest number o
 
 <br>
 
-5. Use `NanoPlot` to check the sequence read set. (Activate the `assembly_env` environment) 
+5. Use `NanoPlot` to check the sequence read set. (Activate the `assembly_env` environment)   
 
 <summary><i>Hint: </i></summary>
 <details>
@@ -84,21 +88,21 @@ Using the sequencing reads of one of the four isolates with the highest number o
 > See [this section](https://github.com/NU-CPGME/lagos_genomics_workshop/wiki/07-Long-Read-Assembly#section-1---assess-nanopore-read-quality) on the **Long Read Assembly** page for the commands. Remember to change the path to the read file from `nanopore_reads/CA.fastq.gz` to `KP.fastq.gz`
 >
 
-</details>
+</details>   
 
 **Questions:**
->  * What is the mean read length?
->  * How many reads are there? 
->  * What is the total number of bases in the reads? 
->  * If the approximate genome size of the organism is 5.5 million bases, what is the average read coverage of the genome based on these results?
+* What is the mean read length?
+* How many reads are there? 
+* What is the total number of bases in the reads? 
+* If the approximate genome size of the organism is 5.5 million bases, what is the average read coverage of the genome based on these results?
 
 <br>
 
 6. Assemble filtered read sequences using `raven`, but remove the `--fungus` option from the command.
 
-    **Questions:**  
-    > * How many total sequences are in the assmbly? 
-    > * How many sequences are circular vs linear?
+**Questions:**  
+* How many total sequences are in the assmbly? 
+* How many sequences are circular vs linear?
 
 <br>
 
@@ -108,13 +112,13 @@ Using the sequencing reads of one of the four isolates with the highest number o
 
 8. Check assembly quality using `quast` relative to the reference genome sequence you downloaded in step 4 above found in the `ncbi_dataset/data/GCF_000240185.1` directory.
 
-    **Questions:**
-    > * What is the total genome size? 
-    > * What is the average percent GC content?
+**Questions:**
+* What is the total genome size? 
+* What is the average percent GC content?
 
 <br>
 
-9. BONUS: Find the 16S rRNA gene sequence using `barrnap` (use `--kingdom bac` instead of `--kingdom euk` in the command) and identify the species using the BLAST 16S ribosomal RNA database
+9. **BONUS**: Find the 16S rRNA gene sequence using `barrnap` (use `--kingdom bac` instead of `--kingdom euk` in the command) and identify the species using the BLAST 16S ribosomal RNA database
 
 
 
