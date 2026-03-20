@@ -52,7 +52,7 @@ Using the sequencing reads of one of the four isolates with the highest number o
 
 i. Devices > USB > General UDisk  
 ii. In the popup click "Cancel"  
-iii. In the terminal type:  
+iii. In the terminal paste:  
 ```Shell
 rsync -aP /media/pathogen/WORKSHOP/KP.fastq.gz /home/pathogen/exercise/
 ```
@@ -88,7 +88,7 @@ iv. Eject the disk after the transfer finishes
 <summary><i>Hint: </i></summary>
 <details>
 
-> See [this section](https://github.com/NU-CPGME/lagos_genomics_workshop/wiki/07-Long-Read-Assembly#section-1---assess-nanopore-read-quality) on the **Long Read Assembly** page for the commands. Remember to change the path to the read file from `nanopore_reads/CA.fastq.gz` to `KP.fastq.gz`
+> See <a href="https://github.com/NU-CPGME/lagos_genomics_workshop/wiki/07-Long-Read-Assembly#section-1---assess-nanopore-read-quality" target="_blank">this section</a> on the **Long Read Assembly** page for the commands. Remember to change the path to the read file from `nanopore_reads/CA.fastq.gz` to `KP.fastq.gz`
 >
 
 </details>   
@@ -108,7 +108,7 @@ iv. Eject the disk after the transfer finishes
 <summary><i>Hint: </i></summary>
 <details>
 
-> See [this section](https://github.com/NU-CPGME/lagos_genomics_workshop/wiki/07-Long-Read-Assembly#section-2---generate-a-de-novo-assembly) on the **Long Read Assembly** page for the commands. Remember to change the path to the read file from `nanopore_reads/CA.fastq.gz` to `KP.fastq.gz`. You can change the output file names, too, if you would like.
+> See <a href="https://github.com/NU-CPGME/lagos_genomics_workshop/wiki/07-Long-Read-Assembly#section-2---generate-a-de-novo-assembly" target="_blank">this section</a> on the **Long Read Assembly** page for the commands. Remember to change the path to the read file from `nanopore_reads/CA.fastq.gz` to `KP.fastq.gz`. You can change the output file names, too, if you would like.
 >
 
 </details> 
@@ -130,7 +130,7 @@ iv. Eject the disk after the transfer finishes
 <summary><i>Hint: </i></summary>
 <details>
 
-> See [this section](https://github.com/NU-CPGME/lagos_genomics_workshop/wiki/07-Long-Read-Assembly#section-3---assembly-characteristics) on the **Long Read Assembly** page for the commands. Remember to change the path to the assembly sequence file you just generated.
+> See <a href="https://github.com/NU-CPGME/lagos_genomics_workshop/wiki/07-Long-Read-Assembly#section-3---assembly-characteristics" target="_blank">this section</a> on the **Long Read Assembly** page for the commands. Remember to change the path to the assembly sequence file you just generated.
 >
 
 </details>
@@ -150,7 +150,7 @@ iv. Eject the disk after the transfer finishes
 <summary><i>Hint: </i></summary>
 <details>
 
-> See [this section](https://github.com/NU-CPGME/lagos_genomics_workshop/wiki/07-Long-Read-Assembly#step-4---species-identification) on the **Long Read Assembly** page for the commands. On the BLAST page, select the "16S ribosomal RNA sequences" database. 
+> See <a href="https://github.com/NU-CPGME/lagos_genomics_workshop/wiki/07-Long-Read-Assembly#step-4---species-identification" target="_blank">this section</a> on the **Long Read Assembly** page for the commands. On the BLAST page, select the "16S ribosomal RNA sequences" database. 
 >
 
 </details>
